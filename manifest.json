@@ -9,8 +9,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5284,
-      "sha256": "88775cdb67cce79b4bc7d41b7eca424c76f426967ade592b8d5a5f37bd9b36a6"
+      "bytes": 5635,
+      "sha256": "ac0d580c9c64fad4395aa9d1619146b57f292428410c2af5ea4bb4cfda0e9cf6"
     },
     {
       "path": "LICENSE",
@@ -20,17 +20,17 @@
     {
       "path": "README.md",
       "bytes": 7741,
-      "sha256": "fbd120ffc649268a3c1eb040da81172188a80d01671d3544fa53f683ba7d5276"
+      "sha256": "c6daabb1eeca9211214421effcf6849ded985c7a1f11cfa89442e361dd9a0afb"
     },
     {
       "path": "docs/chat-edition.en.md",
-      "bytes": 6020,
-      "sha256": "c346c50ca7e5c00e966c9f7dee2e5ec0cb09e5fdbd45f308c8343ab7e07ad231"
+      "bytes": 7903,
+      "sha256": "31d2087876ffee8ddff23e42028debc34fa8b37e6012084bd0f11b3db31ef43b"
     },
     {
       "path": "docs/chat-edition.zh-CN.md",
-      "bytes": 4993,
-      "sha256": "9cee7080f15fb29521a4349e21d63ee6ea64a5cfb87231c1025dd0d97c5af727"
+      "bytes": 6568,
+      "sha256": "23163db621b18aadb5da5a2e4a4bc39c25a77e7a732f94adc2e20411b0582c92"
     },
     {
       "path": "skills/relational-attunement/SKILL.md",

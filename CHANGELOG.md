@@ -1,5 +1,10 @@
 # Release notes
 
+## Chat Edition 0.2
+
+- Updated the canonical Chinese guide and its English reference translation. Added guidance on one-time choices, changes in direction, repairing misreads, and reporting only verified actions. The six response modes are unchanged.
+- Documentation update only. Agent Skill remains 1.1.15; no measured model improvement is claimed.
+
 ## Agent Skill 1.1.15
 
 - Documented how to compare versions without exposing grading material to answering agents, and how to test ordinary skill discovery separately. Evaluation guide only; no measured model results.
